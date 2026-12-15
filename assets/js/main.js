@@ -7,6 +7,8 @@ document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
   initMobileDrawer();
   initFaqAccordion();
+  initBranchFilters();
+  initBranchMiniTabs();
 });
 
 // Sticky Navbar Scroll
@@ -84,5 +86,40 @@ function initFaqAccordion() {
         if (!isOpen) item.classList.add('active');
       });
     }
+  });
+}
+
+// Ubicaciones Page Branch Filter (Ver Ambas / Acapulco / Cruz Grande)
+function initBranchFilters() {
+  const filterBtns = document.querySelectorAll('[data-branch-filter]');
+  const cards = document.querySelectorAll('[data-branch-card]');
+  if (!filterBtns.length || !cards.length) return;
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const target = btn.getAttribute('data-branch-filter');
+      cards.forEach(card => {
+        const cardBranch = card.getAttribute('data-branch-card');
+        card.style.display = (target === 'all' || cardBranch === target) ? 'grid' : 'none';
+      });
+    });
+  });
+}
+
+// Mini Map Tabs on Citas & Contacto Page
+function initBranchMiniTabs() {
+  const tabs = document.querySelectorAll('[data-map-target]');
+  const panes = document.querySelectorAll('.branch-map-pane');
+  if (!tabs.length || !panes.length) return;
+
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const targetId = tab.getAttribute('data-map-target');
+      tabs.forEach(t => t.classList.toggle('active', t === tab));
+      panes.forEach(p => p.classList.toggle('active', p.id === targetId));
+    });
   });
 }

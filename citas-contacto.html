@@ -29,7 +29,8 @@
       <nav class="nav-menu">
         <a href="index.html" class="nav-link">Inicio</a>
         <a href="tratamientos.html" class="nav-link">Tratamientos</a>
-        <a href="casos-clinicos.html" class="nav-link">Servicios Estrella & Tecnología</a>
+        <a href="casos-clinicos.html" class="nav-link">Servicios Estrella</a>
+        <a href="ubicaciones.html" class="nav-link">Ubicaciones</a>
         <a href="citas-contacto.html" class="nav-link active">Diagnóstico & Citas</a>
       </nav>
 
@@ -63,8 +64,9 @@
     <ul class="drawer-nav-list">
       <li><a href="index.html" class="drawer-nav-link"><span>01. Inicio</span> <span>→</span></a></li>
       <li><a href="tratamientos.html" class="drawer-nav-link"><span>02. Tratamientos</span> <span>→</span></a></li>
-      <li><a href="casos-clinicos.html" class="drawer-nav-link"><span>03. Servicios Estrella & Tecnología</span> <span>→</span></a></li>
-      <li><a href="citas-contacto.html" class="drawer-nav-link active"><span>04. Diagnóstico & Citas</span> <span>→</span></a></li>
+      <li><a href="casos-clinicos.html" class="drawer-nav-link"><span>03. Servicios Estrella</span> <span>→</span></a></li>
+      <li><a href="ubicaciones.html" class="drawer-nav-link"><span>04. Ubicaciones</span> <span>→</span></a></li>
+      <li><a href="citas-contacto.html" class="drawer-nav-link active"><span>05. Diagnóstico & Citas</span> <span>→</span></a></li>
     </ul>
     <div style="margin-top: auto; padding-top: 24px;">
       <a href="https://wa.me/527441658828?text=Hola%20Dental%20Jij%C3%B3n%2C%20deseo%20agendar%20mi%20valoraci%C3%B3n." target="_blank" rel="noopener noreferrer" class="btn btn-mint" style="width: 100%;">Escribir por WhatsApp</a>
@@ -279,14 +281,14 @@
             </div>
 
             <div class="form-group">
-              <label class="form-label">Horario Preferido *</label>
+              <label class="form-label">Horario Preferido * <span style="font-weight:400; color:var(--text-muted); font-size:0.82rem;">(sujeto a confirmación por WhatsApp)</span></label>
               <div class="time-slots-grid">
-                <button type="button" class="time-slot-btn" data-time="09:30 AM">09:30 AM</button>
-                <button type="button" class="time-slot-btn selected" data-time="11:00 AM">11:00 AM</button>
-                <button type="button" class="time-slot-btn" data-time="12:30 PM">12:30 PM</button>
+                <button type="button" class="time-slot-btn" data-time="10:00 AM">10:00 AM</button>
+                <button type="button" class="time-slot-btn selected" data-time="11:30 AM">11:30 AM</button>
+                <button type="button" class="time-slot-btn" data-time="01:00 PM">01:00 PM</button>
+                <button type="button" class="time-slot-btn" data-time="02:30 PM">02:30 PM</button>
                 <button type="button" class="time-slot-btn" data-time="04:00 PM">04:00 PM</button>
                 <button type="button" class="time-slot-btn" data-time="05:30 PM">05:30 PM</button>
-                <button type="button" class="time-slot-btn" data-time="06:30 PM">06:30 PM</button>
               </div>
             </div>
 
@@ -325,9 +327,9 @@
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
               </div>
               <div>
-                <div class="contact-text-title">Sede Cruz Grande (Jueves y Viernes)</div>
+                <div class="contact-text-title">Sucursal Cruz Grande (Jueves y Viernes)</div>
                 <div class="contact-text-value">
-                  Consultas en Cruz Grande, Guerrero desde 2018. Atendiendo pacientes de Acapulco, Costa Chica y Costa Grande.
+                  Calle Ricardo Flores Magón, Col. Ricardo Flores Magón, Centro, C.P. 41840, Cruz Grande, Gro. Desde 2018 atendiendo Acapulco, Costa Chica y Costa Grande.
                 </div>
               </div>
             </div>
@@ -360,17 +362,50 @@
             </div>
           </div>
 
-          <div style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--card-border); box-shadow: var(--shadow-sm); height: 270px;">
-            <iframe
-              title="Ubicación Dental Jijón — Edificio Jamateco, Fracc. Magallanes, Acapulco"
-              src="https://maps.google.com/maps?q=Francisco+Pizarro+45,+Fracc+Magallanes,+Acapulco+de+Juarez,+Guerrero&t=&z=16&ie=UTF8&iwloc=&output=embed"
-              width="100%"
-              height="100%"
-              style="border:0;"
-              allowfullscreen=""
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
+          <!-- Mapas Oficiales de Ambas Sucursales -->
+          <div>
+            <div class="branch-mini-tabs">
+              <button type="button" class="branch-mini-tab active" data-map-target="mapPaneAcapulco">📍 Mapa Acapulco</button>
+              <button type="button" class="branch-mini-tab" data-map-target="mapPaneCruzGrande">📍 Mapa Cruz Grande</button>
+            </div>
+
+            <div class="branch-map-pane active" id="mapPaneAcapulco">
+              <div style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--card-border); box-shadow: var(--shadow-sm); height: 270px;">
+                <iframe
+                  title="Ficha Oficial Google Maps — Dental Jijón Acapulco"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15273.154255880701!2d-99.8856949573202!3d16.861614043015773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ca5995c1282c27%3A0xd80a92ed363da04c!2sDental%20Jijon!5e0!3m2!1ses!2smx!4v1797311507150!5m2!1ses!2smx"
+                  width="100%"
+                  height="100%"
+                  style="border:0;"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px; font-size:0.84rem;">
+                <a href="https://www.google.com/maps/place/Dental+Jijon/@16.861614,-99.885695,15z/data=!3m1!4b1!4m6!3m5!1s0x85ca5995c1282c27:0xd80a92ed363da04c!8m2!3d16.8616143!4d-99.8753952!16s%2Fg%2F11_0wj_3ms" target="_blank" rel="noopener noreferrer" style="color:var(--brand-primary-dark); font-weight:700;">Abrir Acapulco en Google Maps →</a>
+                <a href="ubicaciones.html" style="color:var(--text-muted); font-weight:600;">Ver pestaña Ubicaciones</a>
+              </div>
+            </div>
+
+            <div class="branch-map-pane" id="mapPaneCruzGrande">
+              <div style="border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--card-border); box-shadow: var(--shadow-sm); height: 270px;">
+                <iframe
+                  title="Ficha Oficial Google Maps — Dental Jijón Cruz Grande"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15284.315138464299!2d-99.13742685737499!3d16.72292034488264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85c98bd24fc3d84d%3A0xf1c14bdad70fcbd5!2sDental%20Jijon!5e0!3m2!1ses!2smx!4v1797311572343!5m2!1ses!2smx"
+                  width="100%"
+                  height="100%"
+                  style="border:0;"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+              <div style="display:flex; justify-content:space-between; align-items:center; margin-top:10px; font-size:0.84rem;">
+                <a href="https://www.google.com/maps/place/Dental+Jijon/@16.7229203,-99.1374269,15z/data=!3m1!4b1!4m6!3m5!1s0x85c98bd24fc3d84d%3A0xf1c14bdad70fcbd5!8m2!3d16.7229206!4d-99.1271271!16s%2Fg%2F11_222jnvs" target="_blank" rel="noopener noreferrer" style="color:var(--brand-primary-dark); font-weight:700;">Abrir Cruz Grande en Google Maps →</a>
+                <a href="ubicaciones.html" style="color:var(--text-muted); font-weight:600;">Ver pestaña Ubicaciones</a>
+              </div>
+            </div>
           </div>
         </div>
 
@@ -400,7 +435,8 @@
           <li><a href="index.html">01. Inicio</a></li>
           <li><a href="tratamientos.html">02. Tratamientos & Valoración</a></li>
           <li><a href="casos-clinicos.html">03. Servicios Estrella & Tecnología</a></li>
-          <li><a href="citas-contacto.html">04. Diagnóstico Virtual & Citas</a></li>
+          <li><a href="ubicaciones.html">04. Ubicaciones & Sucursales</a></li>
+          <li><a href="citas-contacto.html">05. Diagnóstico Virtual & Citas</a></li>
         </ul>
       </div>
 

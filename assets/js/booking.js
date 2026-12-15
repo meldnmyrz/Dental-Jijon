@@ -216,7 +216,7 @@ function initBookingSystem() {
     dateInput.value = today;
   }
 
-  let selectedTime = '11:00 AM';
+  let selectedTime = '11:30 AM';
 
   slotBtns.forEach(btn => {
     btn.addEventListener('click', () => {
@@ -280,8 +280,8 @@ function downloadIcsCalendar(name, service, branch, dateStr, timeStr) {
     const endIso = `${year}${pad(month)}${pad(day)}T${pad(hour + 1)}${pad(min)}00`;
 
     const locationText = branch.includes('Cruz Grande')
-      ? 'Dental Jijón — Cruz Grande, Guerrero'
-      : 'Dental Jijón — Francisco Pizarro 45, Edificio Jamateco, Consultorio 20, Fracc. Magallanes, Acapulco, Gro.';
+      ? 'Dental Jijón — Calle Ricardo Flores Magón, Col. Ricardo Flores Magón, Centro, 41840 Cruz Grande, Guerrero'
+      : 'Dental Jijón — Francisco Pizarro 45, Edificio Jamateco, Consultorio 20, Fracc. Magallanes, 39670 Acapulco, Gro.';
 
     const icsContent =
 `BEGIN:VCALENDAR

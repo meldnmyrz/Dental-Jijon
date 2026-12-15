@@ -4,6 +4,8 @@
     { "source": "/tratamientos", "destination": "/tratamientos.html" },
     { "source": "/servicios-estrella", "destination": "/casos-clinicos.html" },
     { "source": "/casos-clinicos", "destination": "/casos-clinicos.html" },
+    { "source": "/ubicaciones", "destination": "/ubicaciones.html" },
+    { "source": "/sucursales", "destination": "/ubicaciones.html" },
     { "source": "/citas", "destination": "/citas-contacto.html" },
     { "source": "/contacto", "destination": "/citas-contacto.html" }
   ]
