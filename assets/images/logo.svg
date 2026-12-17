@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Dental Jijón Logo">
   <defs>
     <linearGradient id="djBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0F1B24"/>
-      <stop offset="100%" stop-color="#135D66"/>
+      <stop offset="0%" stop-color="#2B2A24"/>
+      <stop offset="100%" stop-color="#5E6D41"/>
     </linearGradient>
-    <linearGradient id="djGold" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#EBD391"/>
-      <stop offset="50%" stop-color="#C9A24B"/>
-      <stop offset="100%" stop-color="#9B7526"/>
+    <linearGradient id="djBronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAEDCD"/>
+      <stop offset="50%" stop-color="#D4A373"/>
+      <stop offset="100%" stop-color="#A67444"/>
     </linearGradient>
   </defs>
-  <circle cx="60" cy="60" r="57" fill="url(#djBg)" stroke="url(#djGold)" stroke-width="3.5"/>
-  <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(235,211,145,0.28)" stroke-width="1"/>
+  <circle cx="60" cy="60" r="57" fill="url(#djBg)" stroke="url(#djBronze)" stroke-width="3.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="rgba(233,237,201,0.32)" stroke-width="1"/>
   <!-- Stylized modern tooth emblem -->
-  <path d="M44 36 C36 36 31 43 32 53 C33 63 37 73 41 84 C43 89 47 89 49 84 C51 77 54 71 60 71 C66 71 69 77 71 84 C73 89 77 89 79 84 C83 73 87 63 88 53 C89 43 84 36 76 36 C70 36 65 40 60 40 C55 40 50 36 44 36 Z" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M44 36 C36 36 31 43 32 53 C33 63 37 73 41 84 C43 89 47 89 49 84 C51 77 54 71 60 71 C66 71 69 77 71 84 C73 89 77 89 79 84 C83 73 87 63 88 53 C89 43 84 36 76 36 C70 36 65 40 60 40 C55 40 50 36 44 36 Z" fill="none" stroke="#FEFAE0" stroke-width="3.2" stroke-linejoin="round"/>
   <!-- Smile arc accent -->
-  <path d="M44 52 Q60 64 76 52" fill="none" stroke="url(#djGold)" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 52 Q60 64 76 52" fill="none" stroke="url(#djBronze)" stroke-width="3" stroke-linecap="round"/>
   <!-- Brilliance sparkle -->
-  <path d="M84 26 L86.2 31.8 L92 34 L86.2 36.2 L84 42 L81.8 36.2 L76 34 L81.8 31.8 Z" fill="url(#djGold)"/>
+  <path d="M84 26 L86.2 31.8 L92 34 L86.2 36.2 L84 42 L81.8 36.2 L76 34 L81.8 31.8 Z" fill="url(#djBronze)"/>
 </svg>

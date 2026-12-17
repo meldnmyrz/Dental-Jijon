@@ -1,57 +1,63 @@
 /* ==========================================================================
    DENTAL JIJÓN — CLÍNICA DENTAL EN ACAPULCO Y CRUZ GRANDE
-   Official Brand Design System (Estructura inspirada en Zen Odonto)
-   Palette: Deep Ocean Teal (#137A7F) + Champagne Gold (#C9A24B) + Stark White + Obsidian Navy
-   Vibe: Moderno y Premium — Sonrisas diseñadas para brillar.
-   Nota: Puedes ajustar los colores de marca en :root cuando recibas el manual oficial.
+   Official Brand Design System
+   Palette: Verde té (#CCD5AE) + Beige (#E9EDC9) + Seda de maíz (#FEFAE0) + Batido de papaya (#FAEDCD) + Bronce claro (#D4A373)
+   Vibe: Moderno, Orgánico y Premium — Sonrisas diseñadas para brillar.
    ========================================================================== */
 
 :root {
-  /* Brand Colors (Fácil de personalizar con los colores finales de Dental Jijón) */
-  --brand-primary: #137A7F;
-  --brand-primary-dark: #0D5B60;
-  --brand-primary-soft: #E6F4F4;
-  --brand-primary-subtle: #F2FAFA;
-  --brand-primary-glow: rgba(19, 122, 127, 0.28);
+  /* Exact Brand Palette Tokens */
+  --tea-green: #CCD5AE;
+  --sage-beige: #E9EDC9;
+  --cornsilk: #FEFAE0;
+  --papaya-whip: #FAEDCD;
+  --light-bronze: #D4A373;
 
-  /* Compatibilidad con clases utilitarias heredadas */
+  /* Harmonized Functional Colors (derived from the 5 palette tones for high-contrast readability) */
+  --brand-primary: #6B7B4B;
+  --brand-primary-dark: #4E5B35;
+  --brand-primary-soft: #E9EDC9;
+  --brand-primary-subtle: #F4F6E4;
+  --brand-primary-glow: rgba(107, 123, 75, 0.28);
+
+  /* Compatibilidad con clases utilitarias */
   --clean-mint: var(--brand-primary);
   --mint-dark: var(--brand-primary-dark);
   --mint-soft: var(--brand-primary-soft);
   --mint-subtle: var(--brand-primary-subtle);
   --mint-glow: var(--brand-primary-glow);
 
-  --premium-gold: #C9A24B;
-  --gold-light: #EAD394;
-  --gold-dark: #9B7526;
-  --gold-gradient: linear-gradient(135deg, #E6C775 0%, #C9A24B 50%, #9E7828 100%);
-  --gold-glow: rgba(201, 162, 75, 0.34);
+  --premium-gold: #D4A373;
+  --gold-light: #FAEDCD;
+  --gold-dark: #9A6B3B;
+  --gold-gradient: linear-gradient(135deg, #E2B98F 0%, #D4A373 52%, #B27E4D 100%);
+  --gold-glow: rgba(212, 163, 115, 0.36);
 
-  --brand-gold-gradient: linear-gradient(135deg, #137A7F 0%, #C9A24B 100%);
+  --brand-gold-gradient: linear-gradient(135deg, #CCD5AE 0%, #D4A373 100%);
 
-  --pro-black: #0F1B24;
-  --black-surface: #172733;
-  --text-main: #142029;
-  --text-muted: #566773;
-  --text-light: #8294A1;
+  --pro-black: #2B2A24;
+  --black-surface: #3B392F;
+  --text-main: #2E2D26;
+  --text-muted: #646152;
+  --text-light: #8E8A78;
   --text-white: #FFFFFF;
 
   --stark-white: #FFFFFF;
-  --canvas-bg: #FCFBF8;
-  --canvas-alt: #F2F6F7;
+  --canvas-bg: #FEFAE0;
+  --canvas-alt: #FAEDCD;
   --card-bg: #FFFFFF;
-  --card-border: rgba(19, 122, 127, 0.18);
+  --card-border: rgba(204, 213, 174, 0.72);
 
   /* Typography */
   --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
   /* Elevations */
-  --shadow-sm: 0 4px 14px rgba(15, 27, 36, 0.05);
-  --shadow-md: 0 12px 32px rgba(15, 27, 36, 0.08);
-  --shadow-lg: 0 20px 50px rgba(15, 27, 36, 0.12);
-  --shadow-mint: 0 10px 28px rgba(19, 122, 127, 0.28);
-  --shadow-gold: 0 10px 28px rgba(201, 162, 75, 0.28);
+  --shadow-sm: 0 4px 14px rgba(43, 42, 36, 0.05);
+  --shadow-md: 0 12px 32px rgba(43, 42, 36, 0.08);
+  --shadow-lg: 0 20px 50px rgba(43, 42, 36, 0.12);
+  --shadow-mint: 0 10px 28px rgba(107, 123, 75, 0.28);
+  --shadow-gold: 0 10px 28px rgba(212, 163, 115, 0.32);
 
   --radius-sm: 8px;
   --radius-md: 16px;
@@ -92,9 +98,9 @@ body::before {
   width: 100vw;
   height: 100vh;
   background:
-    radial-gradient(circle at 12% 15%, rgba(19, 122, 127, 0.07) 0%, transparent 45%),
-    radial-gradient(circle at 88% 85%, rgba(201, 162, 75, 0.07) 0%, transparent 50%),
-    radial-gradient(circle at 50% 50%, rgba(242, 250, 250, 0.5) 0%, transparent 80%);
+    radial-gradient(circle at 12% 15%, rgba(107, 123, 75, 0.07) 0%, transparent 45%),
+    radial-gradient(circle at 88% 85%, rgba(212, 163, 115, 0.07) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(233, 237, 201, 0.45) 0%, transparent 80%);
   pointer-events: none;
   z-index: -1;
 }
@@ -150,21 +156,21 @@ button, input, select, textarea {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   margin-bottom: 16px;
-  border: 1px solid rgba(19, 122, 127, 0.3);
+  border: 1px solid rgba(107, 123, 75, 0.3);
 }
 
 .brand-badge.badge-gold,
 .zen-badge.badge-gold {
-  background: rgba(201, 162, 75, 0.13);
+  background: rgba(212, 163, 115, 0.13);
   color: var(--gold-dark);
-  border-color: rgba(201, 162, 75, 0.32);
+  border-color: rgba(212, 163, 115, 0.32);
 }
 
 .brand-badge.badge-dark,
 .zen-badge.badge-dark {
-  background: rgba(15, 27, 36, 0.88);
+  background: rgba(43, 42, 36, 0.88);
   color: var(--gold-light);
-  border-color: rgba(201, 162, 75, 0.35);
+  border-color: rgba(212, 163, 115, 0.35);
 }
 
 /* Headings */
@@ -229,7 +235,7 @@ h1, h2, h3, h4 {
 .btn-mint:hover {
   background: var(--brand-primary-dark);
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(19, 122, 127, 0.38);
+  box-shadow: 0 14px 32px rgba(107, 123, 75, 0.38);
 }
 
 .btn-gold {
@@ -240,7 +246,7 @@ h1, h2, h3, h4 {
 
 .btn-gold:hover {
   transform: translateY(-2px);
-  box-shadow: 0 14px 32px rgba(201, 162, 75, 0.42);
+  box-shadow: 0 14px 32px rgba(212, 163, 115, 0.42);
   filter: brightness(1.05);
 }
 
@@ -258,7 +264,7 @@ h1, h2, h3, h4 {
 .btn-outline {
   background: transparent;
   color: var(--pro-black);
-  border: 1.5px solid rgba(15, 27, 36, 0.2);
+  border: 1.5px solid rgba(43, 42, 36, 0.2);
 }
 
 .btn-outline:hover {
@@ -271,7 +277,7 @@ h1, h2, h3, h4 {
   background: #FFFFFF;
   color: var(--pro-black);
   box-shadow: var(--shadow-sm);
-  border: 1px solid rgba(19, 122, 127, 0.22);
+  border: 1px solid rgba(107, 123, 75, 0.22);
 }
 
 .btn-white:hover {
@@ -292,18 +298,18 @@ h1, h2, h3, h4 {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: rgba(252, 251, 248, 0.94);
+  background: rgba(254, 250, 224, 0.94);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(19, 122, 127, 0.14);
+  border-bottom: 1px solid rgba(107, 123, 75, 0.14);
   padding: 14px 0;
   transition: var(--transition);
 }
 
 .site-navbar.scrolled {
-  box-shadow: 0 8px 24px rgba(15, 27, 36, 0.06);
+  box-shadow: 0 8px 24px rgba(43, 42, 36, 0.06);
   padding: 10px 0;
-  background: rgba(255, 255, 255, 0.97);
+  background: rgba(254, 250, 224, 0.97);
 }
 
 .navbar-container {
@@ -434,7 +440,7 @@ h1, h2, h3, h4 {
 .mobile-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(15, 27, 36, 0.5);
+  background: rgba(43, 42, 36, 0.5);
   backdrop-filter: blur(4px);
   z-index: 1000;
   opacity: 0;
@@ -517,10 +523,10 @@ h1, h2, h3, h4 {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(252, 251, 248, 0.97) 0%,
-    rgba(252, 251, 248, 0.92) 44%,
-    rgba(252, 251, 248, 0.62) 72%,
-    rgba(252, 251, 248, 0.18) 100%
+    rgba(254, 250, 224, 0.97) 0%,
+    rgba(254, 250, 224, 0.92) 44%,
+    rgba(254, 250, 224, 0.62) 72%,
+    rgba(254, 250, 224, 0.18) 100%
   );
   z-index: 2;
 }
@@ -545,12 +551,12 @@ h1, h2, h3, h4 {
 }
 
 .hero-title-light .title-gold {
-  color: #B4892B;
+  color: #A87442;
 }
 
 .hero-description-light {
   font-size: 1.15rem;
-  color: #2A3842;
+  color: #3D3B32;
   line-height: 1.72;
   margin-bottom: 32px;
 }
@@ -560,14 +566,14 @@ h1, h2, h3, h4 {
 }
 
 .hero-stats-glass-light {
-  background: rgba(255, 255, 255, 0.93);
+  background: rgba(255, 255, 255, 0.94);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1.5px solid rgba(19, 122, 127, 0.28);
+  border: 1.5px solid rgba(107, 123, 75, 0.28);
   border-radius: var(--radius-md);
   padding: 22px 26px;
   max-width: 600px;
-  box-shadow: 0 12px 32px rgba(15, 27, 36, 0.06);
+  box-shadow: 0 12px 32px rgba(43, 42, 36, 0.06);
 }
 
 .hero-stats-glass-light .stat-num {
@@ -577,7 +583,7 @@ h1, h2, h3, h4 {
 }
 
 .hero-stats-glass-light .stat-label {
-  color: #4A5B67;
+  color: #646152;
   font-size: 0.82rem;
   font-weight: 500;
   margin-top: 6px;
@@ -633,7 +639,7 @@ h1, h2, h3, h4 {
 .clinic-feature-photo {
   border-radius: var(--radius-lg);
   overflow: hidden;
-  border: 2px solid rgba(19, 122, 127, 0.25);
+  border: 2px solid rgba(107, 123, 75, 0.25);
   box-shadow: var(--shadow-md);
 }
 
@@ -698,7 +704,7 @@ h1, h2, h3, h4 {
   width: 500px;
   height: 500px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(19, 122, 127, 0.24) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(107, 123, 75, 0.24) 0%, transparent 70%);
   pointer-events: none;
 }
 
@@ -728,7 +734,7 @@ h1, h2, h3, h4 {
   justify-content: center;
   overflow: hidden;
   background: var(--pro-black);
-  border-bottom: 2px solid rgba(201, 162, 75, 0.35);
+  border-bottom: 2px solid rgba(212, 163, 115, 0.35);
 }
 
 .full-video-hero-bg {
@@ -745,7 +751,7 @@ h1, h2, h3, h4 {
 .full-video-hero-overlay {
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at center, rgba(15, 27, 36, 0.55) 0%, rgba(15, 27, 36, 0.85) 75%, rgba(15, 27, 36, 0.96) 100%);
+  background: radial-gradient(circle at center, rgba(43, 42, 36, 0.55) 0%, rgba(43, 42, 36, 0.85) 75%, rgba(43, 42, 36, 0.96) 100%);
   z-index: 2;
   pointer-events: none;
 }
@@ -820,7 +826,7 @@ h1, h2, h3, h4 {
   color: var(--brand-primary-dark);
   margin-bottom: 22px;
   font-size: 1.5rem;
-  border: 1px solid rgba(19, 122, 127, 0.28);
+  border: 1px solid rgba(107, 123, 75, 0.28);
 }
 
 .pillar-title {
@@ -889,7 +895,7 @@ h1, h2, h3, h4 {
   border-radius: var(--radius-pill);
   background: var(--brand-primary-subtle);
   color: var(--brand-primary-dark);
-  border: 1px solid rgba(19, 122, 127, 0.2);
+  border: 1px solid rgba(107, 123, 75, 0.2);
 }
 
 /* Interactive Tabs for Star Service Deep Dive */
@@ -906,7 +912,7 @@ h1, h2, h3, h4 {
   border-radius: var(--radius-pill);
   font-weight: 600;
   font-size: 0.92rem;
-  border: 1.5px solid rgba(15, 27, 36, 0.14);
+  border: 1.5px solid rgba(43, 42, 36, 0.14);
   background: #FFFFFF;
   color: var(--pro-black);
   cursor: pointer;
@@ -929,7 +935,7 @@ h1, h2, h3, h4 {
   display: none;
   background: #FFFFFF;
   border-radius: var(--radius-lg);
-  border: 1.5px solid rgba(19, 122, 127, 0.22);
+  border: 1.5px solid rgba(107, 123, 75, 0.22);
   box-shadow: var(--shadow-lg);
   padding: 44px;
   animation: fadeIn 0.35s ease;
@@ -950,7 +956,7 @@ h1, h2, h3, h4 {
   background: var(--canvas-alt);
   border-radius: var(--radius-md);
   padding: 20px;
-  border: 1px solid rgba(19, 122, 127, 0.14);
+  border: 1px solid rgba(107, 123, 75, 0.14);
 }
 
 .protocol-step-num {
@@ -982,7 +988,7 @@ h1, h2, h3, h4 {
   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 18px;
   padding-top: 24px;
-  border-top: 1px solid rgba(19, 122, 127, 0.16);
+  border-top: 1px solid rgba(107, 123, 75, 0.16);
 }
 
 /* ==========================================================================
@@ -1044,7 +1050,7 @@ h1, h2, h3, h4 {
 }
 
 .treatment-card.featured {
-  border-color: rgba(201, 162, 75, 0.45);
+  border-color: rgba(212, 163, 115, 0.45);
 }
 
 .treatment-card.featured::before {
@@ -1078,13 +1084,13 @@ h1, h2, h3, h4 {
   align-items: center;
   justify-content: center;
   font-size: 1.4rem;
-  border: 1px solid rgba(19, 122, 127, 0.25);
+  border: 1px solid rgba(107, 123, 75, 0.25);
 }
 
 .treatment-card.gold-icon .treatment-icon {
-  background: rgba(201, 162, 75, 0.14);
+  background: rgba(212, 163, 115, 0.14);
   color: var(--gold-dark);
-  border-color: rgba(201, 162, 75, 0.32);
+  border-color: rgba(212, 163, 115, 0.32);
 }
 
 .treatment-title {
@@ -1101,8 +1107,8 @@ h1, h2, h3, h4 {
 
 .treatment-meta {
   padding: 12px 0;
-  border-top: 1px solid rgba(15, 27, 36, 0.06);
-  border-bottom: 1px solid rgba(15, 27, 36, 0.06);
+  border-top: 1px solid rgba(43, 42, 36, 0.06);
+  border-bottom: 1px solid rgba(43, 42, 36, 0.06);
   display: flex;
   justify-content: space-between;
   gap: 8px;
@@ -1119,9 +1125,9 @@ h1, h2, h3, h4 {
    TREATMENT VALORATION BUILDER (NO PRICES PUBLISHED PER CLINIC PREFERENCE)
    ========================================================================== */
 .calc-wrapper {
-  background: linear-gradient(135deg, #FFFFFF 0%, #F2FAFA 100%);
+  background: linear-gradient(135deg, #FFFFFF 0%, #FAEDCD 100%);
   border-radius: var(--radius-lg);
-  border: 2px solid rgba(19, 122, 127, 0.25);
+  border: 2px solid rgba(107, 123, 75, 0.25);
   box-shadow: var(--shadow-lg);
   padding: 44px;
   margin-top: 56px;
@@ -1147,7 +1153,7 @@ h1, h2, h3, h4 {
   gap: 12px;
   padding: 16px 20px;
   border-radius: var(--radius-md);
-  border: 1.5px solid rgba(15, 27, 36, 0.08);
+  border: 1.5px solid rgba(43, 42, 36, 0.08);
   background: #FFFFFF;
   cursor: pointer;
   transition: var(--transition);
@@ -1173,7 +1179,7 @@ h1, h2, h3, h4 {
   width: 22px;
   height: 22px;
   border-radius: 6px;
-  border: 2px solid rgba(15, 27, 36, 0.22);
+  border: 2px solid rgba(43, 42, 36, 0.22);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1206,7 +1212,7 @@ h1, h2, h3, h4 {
   white-space: nowrap;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
-  background: rgba(19, 122, 127, 0.1);
+  background: rgba(107, 123, 75, 0.1);
 }
 
 .calc-summary-panel {
@@ -1214,7 +1220,7 @@ h1, h2, h3, h4 {
   color: #FFFFFF;
   border-radius: var(--radius-md);
   padding: 32px;
-  border: 1px solid rgba(201, 162, 75, 0.35);
+  border: 1px solid rgba(212, 163, 115, 0.35);
   position: sticky;
   top: 100px;
 }
@@ -1256,7 +1262,7 @@ h1, h2, h3, h4 {
 .quiz-progress-bar-wrap {
   width: 100%;
   height: 8px;
-  background: rgba(15, 27, 36, 0.08);
+  background: rgba(43, 42, 36, 0.08);
   border-radius: var(--radius-pill);
   margin-bottom: 36px;
   overflow: hidden;
@@ -1286,7 +1292,7 @@ h1, h2, h3, h4 {
 .quiz-option-card {
   padding: 22px 18px;
   border-radius: var(--radius-md);
-  border: 2px solid rgba(15, 27, 36, 0.08);
+  border: 2px solid rgba(43, 42, 36, 0.08);
   background: var(--canvas-bg);
   cursor: pointer;
   text-align: center;
@@ -1354,7 +1360,7 @@ h1, h2, h3, h4 {
   width: 100%;
   padding: 14px 18px;
   border-radius: var(--radius-sm);
-  border: 1.5px solid rgba(15, 27, 36, 0.12);
+  border: 1.5px solid rgba(43, 42, 36, 0.12);
   background: var(--canvas-bg);
   font-size: 0.95rem;
   color: var(--text-main);
@@ -1379,7 +1385,7 @@ h1, h2, h3, h4 {
 .time-slot-btn {
   padding: 10px;
   border-radius: var(--radius-sm);
-  border: 1px solid rgba(15, 27, 36, 0.12);
+  border: 1px solid rgba(43, 42, 36, 0.12);
   background: var(--canvas-bg);
   font-size: 0.85rem;
   font-weight: 600;
@@ -1402,7 +1408,7 @@ h1, h2, h3, h4 {
   color: #FFFFFF;
   border-radius: var(--radius-lg);
   padding: 36px;
-  border: 1px solid rgba(201, 162, 75, 0.3);
+  border: 1px solid rgba(212, 163, 115, 0.3);
   display: flex;
   flex-direction: column;
   gap: 22px;
@@ -1418,7 +1424,7 @@ h1, h2, h3, h4 {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: rgba(19, 122, 127, 0.28);
+  background: rgba(107, 123, 75, 0.28);
   color: var(--gold-light);
   display: flex;
   align-items: center;
@@ -1574,7 +1580,7 @@ h1, h2, h3, h4 {
   background: var(--pro-black);
   color: #FFFFFF;
   padding: 80px 0 32px;
-  border-top: 1px solid rgba(201, 162, 75, 0.28);
+  border-top: 1px solid rgba(212, 163, 115, 0.28);
 }
 
 .footer-grid {
@@ -1931,8 +1937,8 @@ h1, h2, h3, h4 {
   .hero-bg-overlay {
     background: linear-gradient(
       180deg,
-      rgba(252, 251, 248, 0.94) 0%,
-      rgba(252, 251, 248, 0.96) 100%
+      rgba(254, 250, 224, 0.94) 0%,
+      rgba(254, 250, 224, 0.96) 100%
     );
   }
 
